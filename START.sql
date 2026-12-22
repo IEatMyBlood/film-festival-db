@@ -1,4 +1,4 @@
--- Селезнев Александр | РПО 25/2 | Кейс 4
+-- Юрий Большаков | РПО 25/2 | Кейс 4
 BEGIN;
 CREATE SCHEMA cinema;
 SET search_path=cinema,public;
